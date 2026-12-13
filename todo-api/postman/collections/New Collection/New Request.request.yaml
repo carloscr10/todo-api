@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8080/api/auth/registro
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombre\": \"Carlos\",\r
+
+    \  \"correo\": \"carlos2@correo.com\",\r
+
+    \  \"password\": \"123456\"\r
+
+    }"
+order: 2000

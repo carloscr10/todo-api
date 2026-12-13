@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:8080/api/tareas/2
+description: ""
+url: http://localhost:8080/api/tareas/1
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0nsv}}"
+order: 1000
